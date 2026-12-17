@@ -11,6 +11,8 @@
 
 El portafolio audiovisual que hice para mostrar mi trabajo como editor de video.
 
+**Código fuente público y disponible para consultar y contribuir.**
+
 [Ver sitio](https://portfolio-santiago-editor.vercel.app/) · [Reportar error](https://github.com/AlcoTalco/santiago-editor/issues) · [Sugerir algo](https://github.com/AlcoTalco/santiago-editor/issues)
 
 </div>
@@ -72,7 +74,7 @@ Abre la URL local que indica Vite. Esta copia pública utiliza los medios que ya
 
 ## Contribuir al proyecto
 
-Si encuentras un error o tienes una idea para mejorar esta versión pública, puedes abrir un issue. Las contribuciones al código de esta demostración son bienvenidas. [Abrir un issue](https://github.com/AlcoTalco/santiago-editor/issues).
+Si encuentras un error o tienes una idea para mejorar esta versión pública, puedes abrir un issue. Las contribuciones al código del portafolio son bienvenidas. [Abrir un issue](https://github.com/AlcoTalco/santiago-editor/issues).
 
 ## Stack tecnológico
 
